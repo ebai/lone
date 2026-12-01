@@ -6,7 +6,7 @@
   "description": "An Astro blog theme. Mincho titles, gothic body, white paper.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ohanai/lone.git"
+    "url": "git+https://github.com/ebai/lone.git"
   },
   "license": "MIT",
   "engines": {

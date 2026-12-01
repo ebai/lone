@@ -19,7 +19,7 @@ Clone this repo as a starter, or add it as a dependency and keep your own `lone.
 ## Quick start
 
 ```bash
-git clone https://github.com/ohanai/lone.git
+git clone https://github.com/ebai/lone.git
 cd lone
 npm install
 npm run dev
@@ -32,7 +32,7 @@ Node 22+.
 ```json
 {
   "dependencies": {
-    "lone": "github:ohanai/lone"
+    "lone": "github:ebai/lone"
   }
 }
 ```
